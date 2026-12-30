@@ -1,0 +1,34 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter & local IDE runtime files
+.ipynb_checkpoints/
+.virtual_documents/
+.github/modernize/
+.vscode/
+.idea/
+
+# Local runtime SQLite database (auto-created on first run)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Temporary OS / Office lock files & previews
+~$*
+*.tmp
+Thumbs.db
+.DS_Store
+deliverables/slide_previews/
+deliverables/__pycache__/
+
+# Secrets (never commit)
+.env
+*.key
+*.pem

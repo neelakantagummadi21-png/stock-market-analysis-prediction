@@ -1,0 +1,418 @@
+{
+  "symbol": "NVDA",
+  "company_name": "NVIDIA Corporation",
+  "exchange": "NASDAQ",
+  "currency": "USD",
+  "period": "3y",
+  "date_range": "2023-12-29 to 2026-12-29",
+  "last_date": "2026-12-29",
+  "last_close": 141.17,
+  "clean_report": {
+    "raw_rows": 752,
+    "duplicates_removed": 0,
+    "missing_filled": 0,
+    "invalid_rows_dropped": 0,
+    "clean_rows": 752
+  },
+  "split_sizes": {
+    "train": 491,
+    "val": 105,
+    "test": 106,
+    "lookback": 30
+  },
+  "base_models_run": [
+    "ARIMA",
+    "Linear Regression",
+    "Random Forest",
+    "LightGBM",
+    "SVR",
+    "LSTM",
+    "GRU",
+    "BiLSTM",
+    "CNN-LSTM",
+    "Transformer"
+  ],
+  "xgboost_installed": false,
+  "lightgbm_installed": true,
+  "sample_rows": [
+    {
+      "Date": "2026-12-21",
+      "Open": 145.02,
+      "High": 145.93,
+      "Low": 140.19,
+      "Close": 141.44,
+      "Adj Close": 141.44,
+      "Volume": 239648200
+    },
+    {
+      "Date": "2026-12-22",
+      "Open": 134.9,
+      "High": 136.45,
+      "Low": 133.89,
+      "Close": 134.93,
+      "Adj Close": 134.93,
+      "Volume": 206874000
+    },
+    {
+      "Date": "2026-12-23",
+      "Open": 133.91,
+      "High": 141.33,
+      "Low": 133.61,
+      "Close": 140.81,
+      "Adj Close": 140.81,
+      "Volume": 200314100
+    },
+    {
+      "Date": "2026-12-24",
+      "Open": 140.02,
+      "High": 143.57,
+      "Low": 139.88,
+      "Close": 141.83,
+      "Adj Close": 141.83,
+      "Volume": 116821500
+    },
+    {
+      "Date": "2026-12-28",
+      "Open": 138.66,
+      "High": 142.29,
+      "Low": 137.71,
+      "Close": 141.85,
+      "Adj Close": 141.85,
+      "Volume": 140549200
+    },
+    {
+      "Date": "2026-12-29",
+      "Open": 141.85,
+      "High": 143.15,
+      "Low": 140.92,
+      "Close": 141.17,
+      "Adj Close": 141.17,
+      "Volume": 55957145
+    }
+  ],
+  "forecasts": {
+    "1": {
+      "target_date": "2026-12-30",
+      "price": 141.64,
+      "ret_pct": 0.33,
+      "lower_90": 132.75,
+      "upper_90": 150.54
+    },
+    "5": {
+      "target_date": "2027-01-05",
+      "price": 140.15,
+      "ret_pct": -0.72,
+      "lower_90": 118.1,
+      "upper_90": 162.2
+    },
+    "10": {
+      "target_date": "2027-01-12",
+      "price": 141.05,
+      "ret_pct": -0.09,
+      "lower_90": 111.25,
+      "upper_90": 170.85
+    },
+    "30": {
+      "target_date": "2027-02-09",
+      "price": 151.64,
+      "ret_pct": 7.42,
+      "lower_90": 101.1,
+      "upper_90": 202.17
+    }
+  },
+  "eval_5d": [
+    {
+      "Rank": 1,
+      "Model": "Transformer",
+      "Family": "Deep Learning",
+      "MAE": 9.997,
+      "RMSE": 12.542,
+      "MAPE (%)": 5.061,
+      "Dir. Acc. (%)": 55.66,
+      "R\u00b2": 0.629,
+      "Mean Bias": 1.628,
+      "Samples": 106
+    },
+    {
+      "Rank": 2,
+      "Model": "Naive Baseline",
+      "Family": "Baseline",
+      "MAE": 10.229,
+      "RMSE": 13.011,
+      "MAPE (%)": 5.218,
+      "Dir. Acc. (%)": 0.0,
+      "R\u00b2": 0.601,
+      "Mean Bias": 2.805,
+      "Samples": 106
+    },
+    {
+      "Rank": 3,
+      "Model": "CNN-LSTM",
+      "Family": "Deep Learning",
+      "MAE": 10.783,
+      "RMSE": 13.351,
+      "MAPE (%)": 5.508,
+      "Dir. Acc. (%)": 44.34,
+      "R\u00b2": 0.58,
+      "Mean Bias": 2.506,
+      "Samples": 106
+    },
+    {
+      "Rank": 4,
+      "Model": "LSTM",
+      "Family": "Deep Learning",
+      "MAE": 11.443,
+      "RMSE": 14.977,
+      "MAPE (%)": 5.946,
+      "Dir. Acc. (%)": 48.113,
+      "R\u00b2": 0.471,
+      "Mean Bias": 6.847,
+      "Samples": 106
+    },
+    {
+      "Rank": 5,
+      "Model": "ARIMA",
+      "Family": "Statistical",
+      "MAE": 11.733,
+      "RMSE": 15.101,
+      "MAPE (%)": 6.057,
+      "Dir. Acc. (%)": 49.057,
+      "R\u00b2": 0.462,
+      "Mean Bias": 5.672,
+      "Samples": 106
+    },
+    {
+      "Rank": 6,
+      "Model": "Ensemble (Weighted)",
+      "Family": "Ensemble",
+      "MAE": 11.673,
+      "RMSE": 15.425,
+      "MAPE (%)": 6.113,
+      "Dir. Acc. (%)": 50.943,
+      "R\u00b2": 0.439,
+      "Mean Bias": 7.924,
+      "Samples": 106
+    },
+    {
+      "Rank": 7,
+      "Model": "GRU",
+      "Family": "Deep Learning",
+      "MAE": 11.831,
+      "RMSE": 15.829,
+      "MAPE (%)": 6.23,
+      "Dir. Acc. (%)": 48.113,
+      "R\u00b2": 0.409,
+      "Mean Bias": 8.964,
+      "Samples": 106
+    },
+    {
+      "Rank": 8,
+      "Model": "Random Forest",
+      "Family": "Machine Learning",
+      "MAE": 12.17,
+      "RMSE": 16.351,
+      "MAPE (%)": 6.405,
+      "Dir. Acc. (%)": 46.226,
+      "R\u00b2": 0.369,
+      "Mean Bias": 6.081,
+      "Samples": 106
+    },
+    {
+      "Rank": 9,
+      "Model": "Ensemble (Meta-Model)",
+      "Family": "Ensemble",
+      "MAE": 12.445,
+      "RMSE": 16.432,
+      "MAPE (%)": 6.523,
+      "Dir. Acc. (%)": 50.943,
+      "R\u00b2": 0.363,
+      "Mean Bias": 9.255,
+      "Samples": 106
+    },
+    {
+      "Rank": 10,
+      "Model": "LightGBM",
+      "Family": "Machine Learning",
+      "MAE": 13.024,
+      "RMSE": 16.97,
+      "MAPE (%)": 6.815,
+      "Dir. Acc. (%)": 45.283,
+      "R\u00b2": 0.321,
+      "Mean Bias": 8.126,
+      "Samples": 106
+    },
+    {
+      "Rank": 11,
+      "Model": "Linear Regression",
+      "Family": "Machine Learning",
+      "MAE": 13.353,
+      "RMSE": 17.963,
+      "MAPE (%)": 7.051,
+      "Dir. Acc. (%)": 50.0,
+      "R\u00b2": 0.239,
+      "Mean Bias": 10.801,
+      "Samples": 106
+    },
+    {
+      "Rank": 12,
+      "Model": "SVR",
+      "Family": "Machine Learning",
+      "MAE": 15.166,
+      "RMSE": 19.23,
+      "MAPE (%)": 7.824,
+      "Dir. Acc. (%)": 44.34,
+      "R\u00b2": 0.128,
+      "Mean Bias": 11.038,
+      "Samples": 106
+    },
+    {
+      "Rank": 13,
+      "Model": "BiLSTM",
+      "Family": "Deep Learning",
+      "MAE": 16.142,
+      "RMSE": 19.343,
+      "MAPE (%)": 8.227,
+      "Dir. Acc. (%)": 48.113,
+      "R\u00b2": 0.118,
+      "Mean Bias": 15.509,
+      "Samples": 106
+    }
+  ],
+  "eval_1d_top5": [
+    {
+      "Rank": 1,
+      "Model": "Naive Baseline",
+      "Family": "Baseline",
+      "MAE": 4.204,
+      "RMSE": 5.328,
+      "MAPE (%)": 2.038,
+      "Dir. Acc. (%)": 0.0,
+      "R\u00b2": 0.89,
+      "Mean Bias": 0.484,
+      "Samples": 106
+    },
+    {
+      "Rank": 2,
+      "Model": "Transformer",
+      "Family": "Deep Learning",
+      "MAE": 4.186,
+      "RMSE": 5.473,
+      "MAPE (%)": 2.044,
+      "Dir. Acc. (%)": 56.604,
+      "R\u00b2": 0.884,
+      "Mean Bias": 1.522,
+      "Samples": 106
+    },
+    {
+      "Rank": 3,
+      "Model": "LightGBM",
+      "Family": "Machine Learning",
+      "MAE": 4.321,
+      "RMSE": 5.496,
+      "MAPE (%)": 2.102,
+      "Dir. Acc. (%)": 45.283,
+      "R\u00b2": 0.883,
+      "Mean Bias": 1.104,
+      "Samples": 106
+    },
+    {
+      "Rank": 4,
+      "Model": "Ensemble (Weighted)",
+      "Family": "Ensemble",
+      "MAE": 4.427,
+      "RMSE": 5.646,
+      "MAPE (%)": 2.16,
+      "Dir. Acc. (%)": 45.283,
+      "R\u00b2": 0.876,
+      "Mean Bias": 2.085,
+      "Samples": 106
+    },
+    {
+      "Rank": 5,
+      "Model": "Ensemble (Meta-Model)",
+      "Family": "Ensemble",
+      "MAE": 4.514,
+      "RMSE": 5.759,
+      "MAPE (%)": 2.202,
+      "Dir. Acc. (%)": 41.509,
+      "R\u00b2": 0.871,
+      "Mean Bias": 2.366,
+      "Samples": 106
+    }
+  ],
+  "eval_30d_top5": [
+    {
+      "Rank": 1,
+      "Model": "GRU",
+      "Family": "Deep Learning",
+      "MAE": 30.368,
+      "RMSE": 38.916,
+      "MAPE (%)": 18.689,
+      "Dir. Acc. (%)": 79.245,
+      "R\u00b2": -0.129,
+      "Mean Bias": 24.457,
+      "Samples": 106
+    },
+    {
+      "Rank": 2,
+      "Model": "Transformer",
+      "Family": "Deep Learning",
+      "MAE": 31.116,
+      "RMSE": 41.862,
+      "MAPE (%)": 19.69,
+      "Dir. Acc. (%)": 66.981,
+      "R\u00b2": -0.307,
+      "Mean Bias": 28.97,
+      "Samples": 106
+    },
+    {
+      "Rank": 3,
+      "Model": "Naive Baseline",
+      "Family": "Baseline",
+      "MAE": 31.291,
+      "RMSE": 42.262,
+      "MAPE (%)": 19.687,
+      "Dir. Acc. (%)": 0.0,
+      "R\u00b2": -0.332,
+      "Mean Bias": 17.339,
+      "Samples": 106
+    },
+    {
+      "Rank": 4,
+      "Model": "CNN-LSTM",
+      "Family": "Deep Learning",
+      "MAE": 36.093,
+      "RMSE": 46.144,
+      "MAPE (%)": 22.447,
+      "Dir. Acc. (%)": 53.774,
+      "R\u00b2": -0.588,
+      "Mean Bias": 35.154,
+      "Samples": 106
+    },
+    {
+      "Rank": 5,
+      "Model": "Ensemble (Weighted)",
+      "Family": "Ensemble",
+      "MAE": 36.6,
+      "RMSE": 46.834,
+      "MAPE (%)": 22.754,
+      "Dir. Acc. (%)": 49.057,
+      "R\u00b2": -0.636,
+      "Mean Bias": 35.887,
+      "Samples": 106
+    }
+  ],
+  "analyst_stance": "Mildly Bearish",
+  "analyst_summary": "NVIDIA Corporation (NVDA \u00b7 NASDAQ) Analysis: Technical indicators currently register a Neutral / Sideways regime (score +1/6), and RSI(14) is neutral at 46.9, consistent with balanced short-term momentum. On the forecasting side, the Ensemble (Weighted) projects a potential decline of 0.72% over the next 5 trading days (target $140.15, 90% range $118.10 \u2013 $162.20), backed by 4/10 base models leaning higher. At the 30-day horizon, the ensemble estimates a gain of 7.42% to $151.64. Realized 20-day annualized volatility is 69.1% (High), so macroeconomic news, earnings surprises, or sudden market events can materially alter the actual path.",
+  "tech_summary": {
+    "bias": "Neutral / Sideways",
+    "score": 1,
+    "rsi": 46.92,
+    "macd": -5.951,
+    "adx": 29.84,
+    "vol_ann_pct": 69.12
+  },
+  "reliance_rows": 740,
+  "reliance_last_close": 1221.0,
+  "reliance_last_date": "2026-12-29"
+}

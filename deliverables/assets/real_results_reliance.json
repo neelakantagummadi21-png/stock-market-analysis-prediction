@@ -1,0 +1,212 @@
+{
+  "symbol": "RELIANCE.NS",
+  "company_name": "Reliance Industries Limited",
+  "exchange": "NSE",
+  "currency": "INR",
+  "date_range": "2023-12-29 to 2026-12-29",
+  "clean_rows": 740,
+  "last_date": "2026-12-29",
+  "last_close": 1221.0,
+  "split_sizes": {
+    "train": 482,
+    "val": 104,
+    "test": 104,
+    "lookback": 30
+  },
+  "tech_summary": {
+    "bias": "Strong Bearish",
+    "score": -4,
+    "rsi": 28.68,
+    "vol_ann_pct": 15.9
+  },
+  "eval_5d": [
+    {
+      "Rank": 1,
+      "Model": "LightGBM",
+      "Family": "Machine Learning",
+      "MAE": 28.503,
+      "RMSE": 37.858,
+      "MAPE (%)": 2.244,
+      "Dir. Acc. (%)": 62.5,
+      "R\u00b2": 0.541,
+      "Mean Bias": -5.187,
+      "Samples": 104
+    },
+    {
+      "Rank": 2,
+      "Model": "Random Forest",
+      "Family": "Machine Learning",
+      "MAE": 29.74,
+      "RMSE": 39.163,
+      "MAPE (%)": 2.354,
+      "Dir. Acc. (%)": 46.154,
+      "R\u00b2": 0.509,
+      "Mean Bias": 2.926,
+      "Samples": 104
+    },
+    {
+      "Rank": 3,
+      "Model": "Naive Baseline",
+      "Family": "Baseline",
+      "MAE": 30.382,
+      "RMSE": 41.477,
+      "MAPE (%)": 2.389,
+      "Dir. Acc. (%)": 0.0,
+      "R\u00b2": 0.449,
+      "Mean Bias": -1.945,
+      "Samples": 104
+    },
+    {
+      "Rank": 4,
+      "Model": "Ensemble (Weighted)",
+      "Family": "Ensemble",
+      "MAE": 29.894,
+      "RMSE": 41.701,
+      "MAPE (%)": 2.349,
+      "Dir. Acc. (%)": 55.769,
+      "R\u00b2": 0.443,
+      "Mean Bias": -3.668,
+      "Samples": 104
+    },
+    {
+      "Rank": 5,
+      "Model": "Ensemble (Meta-Model)",
+      "Family": "Ensemble",
+      "MAE": 30.496,
+      "RMSE": 42.212,
+      "MAPE (%)": 2.39,
+      "Dir. Acc. (%)": 49.038,
+      "R\u00b2": 0.429,
+      "Mean Bias": -7.117,
+      "Samples": 104
+    },
+    {
+      "Rank": 6,
+      "Model": "SVR",
+      "Family": "Machine Learning",
+      "MAE": 31.581,
+      "RMSE": 42.371,
+      "MAPE (%)": 2.496,
+      "Dir. Acc. (%)": 55.769,
+      "R\u00b2": 0.425,
+      "Mean Bias": 4.396,
+      "Samples": 104
+    },
+    {
+      "Rank": 7,
+      "Model": "Linear Regression",
+      "Family": "Machine Learning",
+      "MAE": 31.066,
+      "RMSE": 42.848,
+      "MAPE (%)": 2.446,
+      "Dir. Acc. (%)": 47.115,
+      "R\u00b2": 0.412,
+      "Mean Bias": 2.358,
+      "Samples": 104
+    },
+    {
+      "Rank": 8,
+      "Model": "BiLSTM",
+      "Family": "Deep Learning",
+      "MAE": 30.98,
+      "RMSE": 43.521,
+      "MAPE (%)": 2.429,
+      "Dir. Acc. (%)": 59.615,
+      "R\u00b2": 0.393,
+      "Mean Bias": -5.057,
+      "Samples": 104
+    },
+    {
+      "Rank": 9,
+      "Model": "ARIMA",
+      "Family": "Statistical",
+      "MAE": 31.561,
+      "RMSE": 44.262,
+      "MAPE (%)": 2.476,
+      "Dir. Acc. (%)": 53.846,
+      "R\u00b2": 0.372,
+      "Mean Bias": -1.688,
+      "Samples": 104
+    },
+    {
+      "Rank": 10,
+      "Model": "GRU",
+      "Family": "Deep Learning",
+      "MAE": 32.635,
+      "RMSE": 44.607,
+      "MAPE (%)": 2.579,
+      "Dir. Acc. (%)": 41.346,
+      "R\u00b2": 0.363,
+      "Mean Bias": 9.455,
+      "Samples": 104
+    },
+    {
+      "Rank": 11,
+      "Model": "LSTM",
+      "Family": "Deep Learning",
+      "MAE": 30.728,
+      "RMSE": 44.854,
+      "MAPE (%)": 2.409,
+      "Dir. Acc. (%)": 56.731,
+      "R\u00b2": 0.355,
+      "Mean Bias": -8.758,
+      "Samples": 104
+    },
+    {
+      "Rank": 12,
+      "Model": "CNN-LSTM",
+      "Family": "Deep Learning",
+      "MAE": 31.474,
+      "RMSE": 45.068,
+      "MAPE (%)": 2.487,
+      "Dir. Acc. (%)": 44.231,
+      "R\u00b2": 0.349,
+      "Mean Bias": 3.713,
+      "Samples": 104
+    },
+    {
+      "Rank": 13,
+      "Model": "Transformer",
+      "Family": "Deep Learning",
+      "MAE": 41.661,
+      "RMSE": 58.209,
+      "MAPE (%)": 3.217,
+      "Dir. Acc. (%)": 54.808,
+      "R\u00b2": -0.086,
+      "Mean Bias": -35.272,
+      "Samples": 104
+    }
+  ],
+  "forecasts": {
+    "1": {
+      "target_date": "2026-12-30",
+      "price": 1221.03,
+      "ret_pct": 0.0,
+      "lower_90": 1185.76,
+      "upper_90": 1256.3
+    },
+    "5": {
+      "target_date": "2027-01-05",
+      "price": 1218.05,
+      "ret_pct": -0.24,
+      "lower_90": 1148.73,
+      "upper_90": 1287.37
+    },
+    "10": {
+      "target_date": "2027-01-12",
+      "price": 1222.97,
+      "ret_pct": 0.16,
+      "lower_90": 1124.09,
+      "upper_90": 1321.84
+    },
+    "30": {
+      "target_date": "2027-02-09",
+      "price": 1200.44,
+      "ret_pct": -1.68,
+      "lower_90": 1020.05,
+      "upper_90": 1380.83
+    }
+  },
+  "analyst_stance": "Neutral / Range-Bound",
+  "analyst_summary": "Reliance Industries Limited (RELIANCE.NS \u00b7 NSE) Analysis: Technical indicators currently register a Strong Bearish regime (score -4/6), and RSI(14) is depressed at 28.7 (oversold zone), indicating stretched downside momentum where relief rebounds are possible. On the forecasting side, the Ensemble (Weighted) projects a potential decline of 0.24% over the next 5 trading days (target \u20b91,218.05, 90% range \u20b91,148.73 \u2013 \u20b91,287.37), backed by 5/10 base models leaning higher. At the 30-day horizon, the ensemble estimates a pullback of 1.68% to \u20b91,200.44. Realized 20-day annualized volatility is 15.9% (Low-to-Moderate), so macroeconomic news, earnings surprises, or sudden market events can materially alter the actual path."
+}
