@@ -1,7 +1,28 @@
 # STOCK MARKET ANALYSIS & PREDICTION
 ### Using Statistical, Machine Learning and Deep Learning Techniques
 
+![Dashboard Overview](deliverables/assets/fig_dashboard_overview.png)
+
 An end-to-end Data Science & Machine Learning web application that automatically retrieves live stock market data for **Indian (NSE/BSE)** and **International (NASDAQ, NYSE, LSE, TSE, HKEX, TSX, ASX, XETRA)** equities, performs technical analysis, trains **11 Statistical, ML, and Deep Learning models**, combines them via **two Ensemble strategies**, benchmarks accuracy strictly on unseen chronological test splits, logs predictions to SQLite for **real-world historical verification**, and generates a grounded **AI Financial Market Analyst** brief.
+
+> Developed for **A.V. College of Arts, Science & Commerce (Autonomous) — R25 MDS-308 Mini Project** (M.Sc. Data Science, Sem III, 2026–2027).
+
+---
+
+## Academic Deliverables
+
+| Deliverable | Format | Details |
+| :--- | :---: | :--- |
+| [Project Report (Editable)](deliverables/STOCK_MARKET_ANALYSIS_AND_PREDICTION_REPORT.docx) | `.docx` | 51 pages · 39 chapters + 5 appendices · Auto-updated TOC |
+| [Project Report (Print-Ready)](deliverables/STOCK_MARKET_ANALYSIS_AND_PREDICTION_REPORT.pdf) | `.pdf` | Exact 50 A4 pages · 22 figures & 25 tables |
+| [Presentation Deck (Editable)](deliverables/STOCK_MARKET_ANALYSIS_AND_PREDICTION_PRESENTATION.pptx) | `.pptx` | 20 widescreen slides · Speaker notes on every slide |
+| [Slides PDF Backup](deliverables/PRESENTATION_SLIDES_BACKUP.pdf) | `.pdf` | Instant preview of all 20 slides |
+
+---
+
+## System Architecture
+
+![System Architecture](deliverables/assets/fig_system_architecture.png)
 
 ---
 
@@ -38,12 +59,23 @@ An end-to-end Data Science & Machine Learning web application that automatically
 ## Project Structure
 
 ```
-universal-stock-ai/
+stock-market-analysis-prediction/
 ├── app.py                          # Main Streamlit entrypoint & sidebar routing
+├── StockAI_Demo.ipynb              # 10-cell Jupyter Notebook (with embedded dashboard)
+├── run.bat                         # One-click Windows launcher
 ├── requirements.txt                # Python dependencies
 ├── README.md
 ├── data/
-│   └── stock_ai.db                 # SQLite DB (auto-created)
+│   └── stock_ai.db                 # SQLite DB (auto-created locally, gitignored)
+├── deliverables/
+│   ├── STOCK_MARKET_ANALYSIS_AND_PREDICTION_REPORT.docx
+│   ├── STOCK_MARKET_ANALYSIS_AND_PREDICTION_REPORT.pdf
+│   ├── STOCK_MARKET_ANALYSIS_AND_PREDICTION_PRESENTATION.pptx
+│   ├── PRESENTATION_SLIDES_BACKUP.pdf
+│   ├── assets/                     # Diagrams, live charts & illustrations
+│   └── build_*.py / generate_*.py  # Reproducible report & slide build scripts
+├── tests/
+│   └── smoke_test.py               # End-to-end verification script
 └── src/
     ├── config.py                   # Catalog, exchanges, horizons, colors
     ├── database.py                 # SQLite persistence layer
@@ -66,14 +98,34 @@ universal-stock-ai/
 
 ---
 
+## Sample Benchmark Results (Live NVDA 3Y Run)
+
+![Actual vs Predicted NVDA](deliverables/assets/fig_actual_vs_pred.png)
+
+*Preliminary unseen chronological test split (106 samples, 5-trading-day horizon, Fast preset): `Transformer` achieved RMSE **\$12.54** (MAPE **5.06%**, Directional Accuracy **55.7%**), beating the Naive Random Walk baseline RMSE of **\$13.01**. Additional tickers and optional `XGBoost` results can be generated locally.*
+
+---
+
 ## Running Locally
 
 ```bash
-cd universal-stock-ai
+git clone https://github.com/neelakantagummadi21-png/stock-market-analysis-prediction.git
+cd stock-market-analysis-prediction
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The application opens at `http://localhost:8501`.
+The application opens at `http://localhost:8501` (or double-click `run.bat` on Windows).
 
-> **Note on Deep Learning Backend:** Deep Learning architectures (`LSTM`, `GRU`, `BiLSTM`, `CNN-LSTM`, `Transformer`) are implemented in **PyTorch**, which supports Python 3.14 natively on Windows and automatically uses CUDA if available (otherwise CPU).
+### Running in JupyterLab / Jupyter Notebook
+
+```bash
+jupyter lab
+```
+
+Open `StockAI_Demo.ipynb` and run Cells 1–9 (Cell 9 embeds the live Streamlit dashboard directly inside Jupyter via `IFrame`).
+
+> **Notes:**
+> - Deep Learning architectures (`LSTM`, `GRU`, `BiLSTM`, `CNN-LSTM`, `Transformer`) are implemented in **PyTorch**, which supports Python 3.14 natively on Windows and automatically uses CUDA if available (otherwise CPU).
+> - `XGBoost` is optional and auto-detected at runtime — if skipped during install, run `pip install xgboost` to enable the 11th base model.
+> - **Disclaimer:** Model outputs are probabilistic estimates for research and educational use only — not financial advice.
